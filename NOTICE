@@ -1,0 +1,37 @@
+Copyright (C) 2026 the LARecomp team and contributors
+Team: mzzvxm, BadassBaboon, RenanQueiroz
+Contributors: Graine25
+
+License: GPL-3.0-only with additional terms. See LICENSE and
+LICENSE-ADDITIONAL-TERMS.md.
+
+Third-party materials in thirdparty/ and LICENSES/ are under their own licenses.
+LAR-RXSDK is BSD-3-Clause. Plume and LAR-XenosRecomp are MIT.
+SPIRV-Cross is Apache-2.0.
+SDL GameControllerDB (zlib) supplies assets/gamecontrollerdb.txt.
+See assets/gamecontrollerdb-LICENSE.txt for its copyright and terms.
+The prebuilt archive also includes notices for o1heap, toml++, fmt, volk and
+the applicable GPU memory allocators (MIT), Vulkan headers (Apache-2.0 or MIT),
+xxHash (BSD-2-Clause), Zstandard and FXAA (BSD-3-Clause), FSR 1 and SMAA
+(MIT), and Monocypher (BSD-2-Clause or CC0). See the LICENSES directory.
+SQLite is in the public domain. See LICENSES/sqlite_public_domain.txt.
+Bend Studio screen-space shadows: Copyright 2023 Sony Interactive Entertainment,
+Apache-2.0. See thirdparty/bend-sss/LICENSE.txt.
+
+The ACES fitted tone curve is by Stephen Hill, from Baking Lab by MJP and
+David Neubelt, under the MIT licence. See LICENSES/bakinglab_mit.txt.
+The GT7 tone-mapping reference is Copyright (c) 2025 Polyphony Digital Inc.,
+under the MIT licence. See LICENSES/gt7_mit.txt.
+Minimal AgX is Copyright (c) 2024 Missing Deadlines (Benjamin Wrensch), under
+the MIT licence. See LICENSES/minimal_agx_mit.txt.
+
+The optional NVIDIA Real-Time Denoisers (NRD) build installs NRD-LICENSE.txt,
+ShaderMake-LICENSE.txt, ShaderMake-ThirdPartyLicenses.txt, MathLib-LICENSE.txt
+and DXC-LICENSE-LLVM.txt beside the local library in nrd/. On Windows that
+directory also contains DXC-LICENCE-MIT.txt and DXC-LICENSE-MS.txt.
+
+LARecomp includes no game code or assets. The build generates the recompiled
+game code on the user's machine from their own copy of the game.
+
+Midnight Club and other Take-Two Interactive and Rockstar Games trademarks
+belong to their respective owners.
